@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased overflow-x-hidden;
+  }
+}
+
+.glass-panel {
+  @apply bg-sapphire-900/40 border border-white/5 backdrop-blur-md shadow-2xl rounded-2xl;
+}
+
+::selection {
+  @apply bg-emerald-500/30 text-emerald-100;
+}
