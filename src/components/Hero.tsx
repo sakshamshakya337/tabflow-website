@@ -36,7 +36,7 @@ export function Hero() {
           <a href="#workflow" className="hover:text-white transition-colors">Workflow</a>
           <a href="#reviews" className="hover:text-white transition-colors">Reviews</a>
         </div>
-        <a href="https://drive.google.com/file/d/1qQzx4QBMPGDcCS_boPpegENCD6l7GDHh/view?usp=sharing" className="bg-emerald-500 hover:bg-emerald-400 text-sapphire-950 px-5 py-2.5 rounded-full font-semibold text-sm transition-all flex items-center gap-2">
+        <a href="https://drive.google.com/file/d/1UDPrzr2B0kZZbSRvVAV6D5xToZp_4gRn/view?usp=sharing" className="bg-emerald-500 hover:bg-emerald-400 text-sapphire-950 px-5 py-2.5 rounded-full font-semibold text-sm transition-all flex items-center gap-2">
           <Download size={16} />
           Add to Chrome
         </a>
